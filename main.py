@@ -4,6 +4,7 @@
 Four stars: the vanishing act and the fake ball throw cost
 one star, but elite belly rubs and a total lack of thumbs
 keep this regular coming back. One line, standard library.
+Revised after gate check: rating prefix asserted.
 """
 
 import os
